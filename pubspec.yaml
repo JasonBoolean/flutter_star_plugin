@@ -1,0 +1,22 @@
+name: flutter_star_plugin
+description: Pure Dart Flutter rating plugin supporting multi-criteria, custom icons, and smooth animations.
+version: 0.1.0
+homepage: https://example.com
+publish_to: 'none'
+environment:
+  sdk: '>=2.10.0 <4.0.0'
+  flutter: '>=1.20.0'
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  plugin:
+    platforms:
+      web:
+        dartPluginClass: FlutterStarPlugin
